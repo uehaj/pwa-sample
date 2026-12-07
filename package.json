@@ -34,5 +34,9 @@
   },
   "devDependencies": {
     "gh-pages": "^2.0.1"
+  },
+  "resolutions": {
+    "node-forge": "1.4.2",
+    "html-minifier": "5.0.1"
   }
 }
